@@ -1,5 +1,9 @@
 # Web Crawling & Scraping Examples (Python & Node.js)
 
+To get pages without running browsers and proxies yourself, use the [Web Scraping API](https://hasdata.com/apis/web-scraping-api?utm_source=github&utm_medium=syndication&utm_campaign=find-urls-from-any-domain) from HasData.
+
+[Get an API key](https://app.hasdata.com/sign-up?utm_source=github&utm_medium=syndication&utm_campaign=find-urls-from-any-domain) | [API documentation](https://docs.hasdata.com/apis/web-scraping-api/quickstart?utm_source=github&utm_medium=syndication&utm_campaign=find-urls-from-any-domain)
+
 ![Python 3.10 or newer badge](https://img.shields.io/badge/python-3.10+-blue) ![Node.js 18 or newer badge](https://img.shields.io/badge/node.js-18+-green)
 
 [![HasData, the web scraping API these examples call](banner.png)](https://hasdata.com/?utm_source=github&utm_medium=syndication&utm_campaign=find-all-urls-on-a-domain&utm_content=find-urls-from-any-domain-readme)
