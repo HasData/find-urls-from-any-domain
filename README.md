@@ -6,6 +6,10 @@
 
 This repository contains practical examples of website link collection using **Python** and **Node.js**. It covers the whole route, from basic sitemap parsing with `requests` to crawling entire websites and scraping Google SERPs with HasData’s API.
 
+`crawler_hasdata.py` collects a site's URLs with a HasData crawler job. The Map endpoint of the [HasData Web Scraping API](https://hasdata.com/apis/web-scraping-api?utm_source=github&utm_medium=syndication&utm_campaign=find-all-urls-on-a-domain&utm_content=find-urls-from-any-domain-readme-link) is a second way: it combines sitemap URLs with the links on the starting page.
+
+[Get an API key](https://app.hasdata.com/sign-up?utm_source=github&utm_medium=syndication&utm_campaign=find-all-urls-on-a-domain&utm_content=find-urls-from-any-domain-readme-link) · [Map documentation](https://docs.hasdata.com/apis/web-scraping-api/map?utm_source=github&utm_medium=syndication&utm_campaign=find-all-urls-on-a-domain&utm_content=find-urls-from-any-domain-readme-link)
+
 ## Table of Contents
 
 1. [Requirements](#requirements)
