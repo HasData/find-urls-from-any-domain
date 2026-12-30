@@ -23,8 +23,10 @@ root = ET.fromstring(response.json().get("content"))
 namespace = {'ns': 'http://www.sitemaps.org/schemas/sitemap/0.9'}
 links = [loc.text for loc in root.findall('.//ns:loc', namespace)]
 
-with open("output.json", 'w', encoding='utf-8') as f:
+with open("sitemap_links.txt", 'w', encoding='utf-8') as f:
     for link in links:
         f.write(link + '\n')
+
+print(f"Saved {len(links)} links to sitemap_links.txt")
 
 

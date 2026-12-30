@@ -59,16 +59,16 @@ The HasData examples need an API key, free after sign-up.
 The two folders mirror each other, one script per method.
 
 ```
-web-scraping-examples/
+find-urls-from-any-domain/
 │
-├── python/
+├── Python/
 │   ├── sitemap_scraper_requests.py
 │   ├── sitemap_scraper_hasdata.py
 │   ├── crawler_hasdata.py
 │   ├── crawler_ai_hasdata.py
 │   ├── google_serp_scraper_hasdata.py
 │
-├── nodejs/
+├── NodeJS/
 │   ├── sitemap_scraper_requests.js
 │   ├── sitemap_scraper_hasdata.js
 │   ├── crawler_hasdata.js
@@ -109,7 +109,7 @@ Change this data:
 | `API_KEY`    | Your HasData API key         | `'111-1111-11-1'`                            |
 | `sitemapUrl` | URL of the sitemap to scrape | `'https://vuejs.org/sitemap.xml'` |
 
-Same parse as above, the request just travels through a residential exit.
+Same parse as above, the request just travels through a HasData datacenter proxy.
 
 
 ### Full Website Crawling (HasData)
@@ -125,7 +125,7 @@ Change this data:
 | `payload.urls`  | List of URLs to crawl               | `['https://vuejs.org']` |
 | `output_path`   | Filename to save the collected URLs | `'results_<job_id>.json'`          |
 
-Fifty pages is a polite default, raise `limit` once the first run looks right.
+Twenty pages is a polite default, raise `limit` once the first run looks right.
 
 
 

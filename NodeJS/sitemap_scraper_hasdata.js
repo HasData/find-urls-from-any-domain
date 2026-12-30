@@ -35,7 +35,7 @@ const headers = {
       }
     }
 
-    fs.writeFileSync("output.json", urls.join("\n"), "utf-8");
+    fs.writeFileSync("sitemap_links.txt", urls.join("\n"), "utf-8");
     console.log(`Saved ${urls.length} links to sitemap_links.txt`);
   } catch (error) {
     console.error("Error:", error.message);
